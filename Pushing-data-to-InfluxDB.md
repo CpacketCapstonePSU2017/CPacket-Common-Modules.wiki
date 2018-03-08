@@ -1,5 +1,5 @@
 IO framework contains `InfluxDBConnector` that allows you to connect with your InfluxDB. 
-For that, you should have parameters, such as `host`, `port`, `username`, `password` and `database`. By default those are defined in `db_config.py` except 'database' which is set by default in connector to be None.
+For that, you should have parameters, such as `host`, `port`, `username`, `password` and `database`. By default those are defined in `db_config.py` except `database` which is set by default in connector to be None.
 
 The functionality:
 - `create_database(database)` - Create a new database in InfluxDB.
