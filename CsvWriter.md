@@ -17,3 +17,6 @@ It contains methods such as:
 - To get the data from `InfluxDB` into `csv` file: 
 
 `data_to_csv_file(db_query)`
+
+
+It uses the files in `resources` folder. So, if you want to write data to database from some `csv` file make sure to put it there. And vice versa, all the data you request from `InfluxDB` will be stored in `resources` folder.
