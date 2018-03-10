@@ -22,7 +22,7 @@ It contains methods such as:
 It uses the files in `resources` folder. So, if you want to write data to database from some `csv` file make sure to put it there. And vice versa, all the data you request from `InfluxDB` will be stored in `resources` folder.
 
 ## How to use
-You can create an instance of `CsvWriter` just by doing:
+You can create an instance of `CsvWriter` like this:
 
 `self._data_writer = CsvWriter(host=db_config.host, port=db_config.port, username=db_config.username,
                                  password=db_config.password, database=your_database)`
