@@ -4,3 +4,5 @@ The project relies on a TICK stack items (InfluxDB/Chronograf/Grafana) for stori
 You can setup InfluxDB on your machine and use it to work with databases locally.
 
 Instructions - https://docs.influxdata.com/influxdb/v0.9/introduction/installation/ 
+
+## Remote
