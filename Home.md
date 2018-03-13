@@ -20,4 +20,4 @@ This modules contains a sharable functionality required both by Traffic Predicto
 #### `csv_file_to_db.py`
 
 * `csv_file_to_db()` - Implementation. Read the given csv file and write its content to database.
-* `write_data()` - Calls `csv_file_to_db()`. Will be called by `CsvWriter`
+* `write_data()` - Calls `csv_file_to_db()`. Will be called by `CsvWriter`.
