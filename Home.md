@@ -37,3 +37,15 @@ interval.
 * `list_instances()` - Currently prints id, private ip, public ip of each ec2 instance.
 * `list_security_groups()` - Lists all the security groups.
 * `create_security_group()` - Creates a security group with given ip permissions.
+
+### `/io_framework/db_connector`
+
+#### `db_connector.py`
+
+`class InfluxDBConnector` - used to connect to InfluxDB by using API
+* `create_database()` - Create a new database in InfluxDB.
+* `delete_database()` - Delete a database from InfluxDB.
+* `list_databases()` - Get the list of databases in InfluxDB.
+* `list_measurements()` - Get the list of measurements in database in InfluxDB.
+* `write_points()` - Write points to database with a specific measurement.
+* `query()` - Send a query to database.
