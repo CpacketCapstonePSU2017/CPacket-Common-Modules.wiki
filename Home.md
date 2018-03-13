@@ -6,6 +6,7 @@ This modules contains a sharable functionality required both by Traffic Predicto
 
 `class Stats` - a simple function for distributions
 
+
 ### `/io_framework/`
 
 #### `csw_writer.py`
@@ -38,6 +39,7 @@ interval.
 * `list_security_groups()` - Lists all the security groups.
 * `create_security_group()` - Creates a security group with given ip permissions.
 
+
 ### `/io_framework/db_connector`
 
 #### `db_connector.py`
@@ -49,6 +51,7 @@ interval.
 * `list_measurements()` - Get the list of measurements in database in InfluxDB.
 * `write_points()` - Write points to database with a specific measurement.
 * `query()` - Send a query to database.
+
 
 ### `/resources/`
 
