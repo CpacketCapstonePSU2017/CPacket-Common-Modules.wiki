@@ -49,3 +49,11 @@ interval.
 * `list_measurements()` - Get the list of measurements in database in InfluxDB.
 * `write_points()` - Write points to database with a specific measurement.
 * `query()` - Send a query to database.
+
+### `/resources/`
+
+#### `config.py`
+Contains `RESOURCES_DIR` pointing to `resources` folder.
+
+#### `db_config.py`
+Contains InfluxDB credentials. Local for Travis CI, remote otherwise.
