@@ -8,7 +8,7 @@ This modules contains a sharable functionality required both by Traffic Predicto
 
 ### `/io_framework/`
 
-#### `/csw_writer.py`
+#### `csw_writer.py`
 
 `class CsvWriter` -     This class works with DataFrame object that will be convertedTo a CSV file (Comma Separated Values).
 
@@ -21,3 +21,8 @@ This modules contains a sharable functionality required both by Traffic Predicto
 
 * `csv_file_to_db()` - Implementation. Read the given csv file and write its content to database.
 * `write_data()` - Calls `csv_file_to_db()`. Will be called by `CsvWriter`.
+
+#### `csv_fill_data_gaps.py`
+This file includes methods that can be used to correct data gaps in timeseries datasets with a per 15 min timestamp
+interval.
+* `fill_data_gaps()` - fill the data gaps by taking the mean of the surrounding datapoints
