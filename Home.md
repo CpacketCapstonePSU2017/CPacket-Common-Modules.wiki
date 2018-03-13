@@ -10,7 +10,7 @@ This modules contains a sharable functionality required both by Traffic Predicto
 
 #### `csw_writer.py`
 
-`class CsvWriter` -     This class works with DataFrame object that will be convertedTo a CSV file (Comma Separated Values).
+`class CsvWriter` -     This class works with DataFrame object that will be converted to a CSV file (Comma Separated Values).
 
 * `data_to_csv_file()` - Writes the new CSV file from scratch using the data that comes from database.
 * `csv_file_to_db()` -  Wrapper. Read the given csv file and write its content to database.
