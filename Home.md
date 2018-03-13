@@ -26,3 +26,9 @@ This modules contains a sharable functionality required both by Traffic Predicto
 This file includes methods that can be used to correct data gaps in timeseries datasets with a per 15 min timestamp
 interval.
 * `fill_data_gaps()` - fill the data gaps by taking the mean of the surrounding datapoints
+
+#### csv_to_dataframe.py
+* `csv_to_dataframe()` - Implementation. Convert a csv file into a dataframe.
+* `write_dataframe()` - Calls `csv_to_dataframe()`. Will be called by `CsvWriter`.
+* `csv_to_dataframe_date_selection()` - Implementation. Convert a csv file into a dataframe with given date range.
+* `read_dataframe_date_selection()` - Calls `csv_to_dataframe_date_selection()`. Will be called by `CsvWriter`.
