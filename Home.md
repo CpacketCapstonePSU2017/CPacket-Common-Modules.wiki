@@ -32,3 +32,8 @@ interval.
 * `write_dataframe()` - Calls `csv_to_dataframe()`. Will be called by `CsvWriter`.
 * `csv_to_dataframe_date_selection()` - Implementation. Convert a csv file into a dataframe with given date range.
 * `read_dataframe_date_selection()` - Calls `csv_to_dataframe_date_selection()`. Will be called by `CsvWriter`.
+
+#### list_instances.py
+* `list_instances()` - Currently prints id, private ip, public ip of each ec2 instance.
+* `list_security_groups()` - Lists all the security groups.
+* `create_security_group()` - Creates a security group with given ip permissions.
