@@ -25,7 +25,7 @@ This modules contains a sharable functionality required both by Traffic Predicto
 
 #### `csv_fill_data_gaps.py`
 This file includes methods that can be used to correct data gaps in timeseries datasets with a per 15 min timestamp
-interval.
+interval. For a full description click [here](https://github.com/CpacketCapstonePSU2017/CPacket-Common-Modules/wiki/Description-Of-The-Fill-Data-Gaps-Method)
 * `fill_data_gaps()` - fill the data gaps by taking the mean of the surrounding datapoints
 
 #### `csv_to_dataframe.py`
