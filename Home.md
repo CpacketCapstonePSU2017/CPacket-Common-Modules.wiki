@@ -14,6 +14,8 @@ _These folders need to be put in separate pages with the subject they correspond
 
 ### `/io_framework/`
 
+
+_this section should be deleted, as most of it is already detailed in the csv writer wiki page.  Any parts that are not described in that wiki should be put into that wiki instead of here._
 #### `csw_writer.py`
 
 `class CsvWriter` -     This class works with DataFrame object that will be converted to a CSV file (Comma Separated Values).
@@ -28,16 +30,17 @@ _These folders need to be put in separate pages with the subject they correspond
 * `csv_file_to_db()` - Implementation. Read the given csv file and write its content to database.
 * `write_data()` - Calls `csv_file_to_db()`. Will be called by `CsvWriter`.
 
-#### `csv_fill_data_gaps.py`
-This file includes methods that can be used to correct data gaps in timeseries datasets with a per 15 min timestamp
-interval. For a full description click [here](https://github.com/CpacketCapstonePSU2017/CPacket-Common-Modules/wiki/Description-Of-The-Fill-Data-Gaps-Method)
-* `fill_data_gaps()` - fill the data gaps by taking the mean of the surrounding datapoints
-
 #### `csv_to_dataframe.py`
 * `csv_to_dataframe()` - Implementation. Convert a csv file into a dataframe.
 * `write_dataframe()` - Calls `csv_to_dataframe()`. Will be called by `CsvWriter`.
 * `csv_to_dataframe_date_selection()` - Implementation. Convert a csv file into a dataframe with given date range.
 * `read_dataframe_date_selection()` - Calls `csv_to_dataframe_date_selection()`. Will be called by `CsvWriter`.
+
+_These functions should be described in the "Reference" section of the fill data gaps wiki page._
+#### `csv_fill_data_gaps.py`
+This file includes methods that can be used to correct data gaps in timeseries datasets with a per 15 min timestamp
+interval. For a full description click [here](https://github.com/CpacketCapstonePSU2017/CPacket-Common-Modules/wiki/Description-Of-The-Fill-Data-Gaps-Method)
+* `fill_data_gaps()` - fill the data gaps by taking the mean of the surrounding datapoints
 
 #### `list_instances.py`
 * `list_instances()` - Currently prints id, private ip, public ip of each ec2 instance.
