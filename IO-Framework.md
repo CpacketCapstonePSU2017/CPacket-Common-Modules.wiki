@@ -24,12 +24,12 @@ _path/location/here_
 
 ### csv_file_to_db.py
 **Methods:**
-* **csv_file_to_db()**: Implementation function. Reads the given csv file and writes its content to database. _Detail the parameters for this function._
-* **write_data()**: Calls csv_file_to_db(). Will be called by CsvWriter.
+* `csv_file_to_db()`: Implementation function. Reads the given csv file and writes its content to database. _Detail the parameters for this function._
+* `write_data()`: Calls csv_file_to_db(). Will be called by CsvWriter.
 
 ### csv_to_dataframe.py
 **Methods:**
-* **csv_to_dataframe()**: Implementation function. Converts a csv file into a dataframe.
-* **write_dataframe()**: Calls csv_to_dataframe(). Will be called by CsvWriter.
-* **csv_to_dataframe_date_selection()**: Implementation function. Converts a csv file into a dataframe with given date range.
-* **read_dataframe_date_selection()**: Calls csv_to_dataframe_date_selection(). Will be called by CsvWriter.
+* `csv_to_dataframe()`: Implementation function. Converts a csv file into a dataframe.
+* `write_dataframe()`: Calls csv_to_dataframe(). Will be called by CsvWriter.
+* `csv_to_dataframe_date_selection()`: Implementation function. Converts a csv file into a dataframe with given date range.
+* `read_dataframe_date_selection()`: Calls csv_to_dataframe_date_selection(). Will be called by CsvWriter.
