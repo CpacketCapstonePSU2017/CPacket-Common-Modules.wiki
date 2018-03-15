@@ -5,6 +5,8 @@ These modules contain a sharable functionality required both by Traffic Predicto
 ## Modules:
 _List all the modules (all the other pages linked to in this wiki)_
 
+_These folders need to be put in separate pages with the subject they correspond to.  For example, any IO Framework folder should go in the IO Framework page._
+
 ### `/dist_functions/`
 
 `class Stats` - a simple function for distributions
