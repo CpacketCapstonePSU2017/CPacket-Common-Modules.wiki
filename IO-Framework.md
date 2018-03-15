@@ -29,4 +29,7 @@ _path/location/here_
 
 ### csv_to_dataframe.py
 **Methods:**
-* _Specify methods here_
+* **csv_to_dataframe()**: Implementation function. Converts a csv file into a dataframe.
+* **write_dataframe()**: Calls csv_to_dataframe(). Will be called by CsvWriter.
+* **csv_to_dataframe_date_selection()**: Implementation function. Converts a csv file into a dataframe with given date range.
+* **read_dataframe_date_selection()**: Calls csv_to_dataframe_date_selection(). Will be called by CsvWriter.
