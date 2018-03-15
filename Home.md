@@ -6,7 +6,7 @@ These modules contain a sharable functionality required both by [Traffic Predict
 _List all the modules (all the other pages linked to in this wiki)_
 * [**io_framework**](https://github.com/CpacketCapstonePSU2017/CPacket-Common-Modules/wiki/IO-Framework)
 * [**csv_fill_data_gaps.py**](https://github.com/CpacketCapstonePSU2017/CPacket-Common-Modules/wiki/Description-of-the-Fill-Data-Gaps-Method)
-* [**InfluxDB configuration**](https://github.com/CpacketCapstonePSU2017/CPacket-Common-Modules/wiki/Configuring-InfluxDB-(Local-and-Remote)) and [**use**](https://github.com/CpacketCapstonePSU2017/CPacket-Common-Modules/wiki/Pushing-and-Pulling-Data-with-InfluxDB)
+* InfluxDB [**configuration**](https://github.com/CpacketCapstonePSU2017/CPacket-Common-Modules/wiki/Configuring-InfluxDB-(Local-and-Remote)) and [**use**](https://github.com/CpacketCapstonePSU2017/CPacket-Common-Modules/wiki/Pushing-and-Pulling-Data-with-InfluxDB)
 
 
 ## EC2 methods
