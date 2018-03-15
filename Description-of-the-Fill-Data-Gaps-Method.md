@@ -6,4 +6,4 @@ Additionally, this code checks to make sure that when the first timestamp in the
 **csv_fill_data_gaps.py**
 
 ## Methods:
-* **fill_data_gaps()**
+* `fill_data_gaps()`
