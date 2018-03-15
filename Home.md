@@ -1,6 +1,9 @@
 Welcome to the CPacket-Common-Modules wiki!
 
-This modules contains a sharable functionality required both by Traffic Predictor and Traffic Generator.
+These modules contain a sharable functionality required both by Traffic Predictor and Traffic Generator.
+
+## Modules:
+_List all the modules (all the other pages linked to in this wiki)_
 
 ### `/dist_functions/`
 
