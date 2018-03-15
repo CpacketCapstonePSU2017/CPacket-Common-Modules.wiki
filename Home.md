@@ -15,6 +15,6 @@ Contained in the file **list_instances.py**:
 * `create_security_group()` - Creates a security group with given ip permissions.
 
 ## Resources
-* `config.py`: Contains `RESOURCES_DIR` pointing to `resources` folder.
+* **config.py**: Contains `RESOURCES_DIR` pointing to `resources` folder.
 
-* `db_config.py`: Contains InfluxDB credentials. Local for Travis CI, remote otherwise.
+* **db_config.py**: Contains InfluxDB credentials. Local for Travis CI, remote otherwise.
