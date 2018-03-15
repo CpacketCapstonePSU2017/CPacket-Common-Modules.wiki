@@ -6,30 +6,16 @@ These modules contain a sharable functionality required both by [Traffic Predict
 _List all the modules (all the other pages linked to in this wiki)_
 * [**io_framework**](https://github.com/CpacketCapstonePSU2017/CPacket-Common-Modules/wiki/IO-Framework)
 * [**csv_fill_data_gaps.py**](https://github.com/CpacketCapstonePSU2017/CPacket-Common-Modules/wiki/Description-of-the-Fill-Data-Gaps-Method)
+* [**InfluxDB configuration**](https://github.com/CpacketCapstonePSU2017/CPacket-Common-Modules/wiki/Configuring-InfluxDB-(Local-and-Remote)) and [**use**](https://github.com/CpacketCapstonePSU2017/CPacket-Common-Modules/wiki/Pushing-and-Pulling-Data-with-InfluxDB)
 
-#### `list_instances.py`
+
+## EC2 methods
+Contained in the file **list_instances.py**:
 * `list_instances()` - Currently prints id, private ip, public ip of each ec2 instance.
 * `list_security_groups()` - Lists all the security groups.
 * `create_security_group()` - Creates a security group with given ip permissions.
 
+## Resources
+* `config.py`: Contains `RESOURCES_DIR` pointing to `resources` folder.
 
-### `/io_framework/db_connector`
-
-#### `db_connector.py`
-
-`class InfluxDBConnector` - used to connect to InfluxDB by using API
-* `create_database()` - Create a new database in InfluxDB.
-* `delete_database()` - Delete a database from InfluxDB.
-* `list_databases()` - Get the list of databases in InfluxDB.
-* `list_measurements()` - Get the list of measurements in database in InfluxDB.
-* `write_points()` - Write points to database with a specific measurement.
-* `query()` - Send a query to database.
-
-
-### `/resources/`
-
-#### `config.py`
-Contains `RESOURCES_DIR` pointing to `resources` folder.
-
-#### `db_config.py`
-Contains InfluxDB credentials. Local for Travis CI, remote otherwise.
+* `db_config.py`: Contains InfluxDB credentials. Local for Travis CI, remote otherwise.
