@@ -3,7 +3,6 @@ The purpose of this code is to give the ability to correct any data gaps that ma
 Additionally, this code checks to make sure that when the first timestamp in the dataset does not fall on the first day of the week (Monday) then timestamps from the beginning through the first Sunday will be removed. Also, if the last timestamp in the dataset does not fall on the last day of the week (Sunday) than timestamps from the last timstamp through the proceeding Monday will be removed. This will ensure that only full weeks worth of data are included in the corrected dataset. The output dataset will be `count = number_of_datapoints_in_a_day * days_in_a_week * number_of_weeks_in_corrected_dataset`
 
 ## File:
-## File:
 **csv_fill_data_gaps.py**
 
 ## Methods:
